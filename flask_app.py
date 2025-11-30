@@ -12,7 +12,7 @@ def hello_world():
 @app.route('/greet')
 @app.route('/greet/<name>')
 def greet(name=""):
-    """Render a greeting message"""
+    """Render a greeting message."""
     return f"<h1>Hello {name}</h1>"
 
 
